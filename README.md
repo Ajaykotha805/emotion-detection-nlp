@@ -1,0 +1,1 @@
+This project uses Natural Language Processing and Machine Learning to detect emotions from text. The model analyzes input text and predicts emotions such as happy, sad, angry, or neutral. Python and NLP techniques were used to preprocess the text and train the model.
